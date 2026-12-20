@@ -11,6 +11,6 @@ Here is where things currently stand on the **[Kingdom Event]**:
 * 🟢 **[Chat Popup](https://github.com/MCOasisDevelopment/ChatPopup)**
 * 🟢 **[Staff Assistance](https://github.com/MCOasisDevelopment/StaffAssistance)**
 * 🟢 **[Kingdom Teleport](https://github.com/MCOasisDevelopment/KingdomTeleportation)**
-* 🟡 **[Proximity Chat](https://github.com/MCOasisDevelopment/ProximityChat)**
+* 🟢 **[Proximity Chat](https://github.com/MCOasisDevelopment/ProximityChat)**
 * 🟡 **[Limited Features](https://github.com/MCOasisDevelopment/LimitedFeatures)**
 * 🟢 **[World Guard Map Protection](https://github.com/MCOasisDevelopment/WorldGuardMapProtection)**
